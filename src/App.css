@@ -1,0 +1,101 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container{
+  display: flex;
+  height: 100vh;
+}
+
+
+.left{
+  width: 50%;
+  background: url('./assets/entregador.jpg') no-repeat center;
+  background-size: cover;
+}
+
+
+.right{
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+}
+
+.login-box{
+  width: 355px;
+}
+
+.logo{
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #ea1d2c;
+  margin-bottom: 30px;
+}
+
+h2{
+  margin-bottom: 20px;
+  color: #fffdfd;
+}
+
+label{
+  font-size: 14px;
+  color: #ffffff;
+}
+
+input{
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+input:focus{
+  border-color: #ea1d2c;
+  outline: none;
+}
+
+button{
+  width: 100%;
+  padding: 14px;
+  background-color: #ea1d2c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover{
+  background-color: #c41623;
+}
+
+a {
+  display: block;
+  text-align: left;
+  margin-top: 15px;
+  font-size: 13px;
+  color: #ea1d2c;
+  text-decoration: none;
+}
+
+a:hover{
+  text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .left {
+    display: none;
+  }
+
+  .right{
+    width: 100%;
+  }
+}
